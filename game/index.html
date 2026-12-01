@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpetal Hollow — a pocket garden</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <section class="help">
+    <h2>How to garden</h2>
+    <p><strong>Plant:</strong> click a seed card (or press 1–6), then click an empty bed. A second click on the seed card you already hold buys one more seed of that crop.</p>
+    <p><strong>Water:</strong> press W (or the watering-can tool) and click a bed. Crops only grow on days they were watered, and rain waters every bed for free.</p>
+    <p><strong>Harvest:</strong> press E and click a READY crop. Sell the basket with S or the green button — crops pay a bonus in their favourite season.</p>
+    <p><strong>End day:</strong> press Enter (or the orange button) to grow the garden overnight. Weeds may sprout; watering washes them away, but a weed left on a crop steals a day of growth.</p>
+    <p>The year lasts 40 days — Spring, Summer, Autumn, Winter, ten days each. Your final score is your coins, plus the basket's value, plus two points per crop harvested. Press R to garden a new year.</p>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
