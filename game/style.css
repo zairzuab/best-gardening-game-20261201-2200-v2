@@ -1,0 +1,42 @@
+/* Sunpetal Hollow — page chrome around the canvas. */
+body {
+  margin: 0;
+  background: #2b2118;
+  color: #f3e7cf;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.stage {
+  width: 1280px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+canvas#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #7cc46a;
+}
+
+.help {
+  margin-top: 16px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  background: #3a2d20;
+  line-height: 1.5;
+}
+
+.help h2 {
+  margin: 0 0 8px;
+  color: #ffd23f;
+  font-size: 20px;
+}
+
+.help p {
+  margin: 6px 0;
+}
